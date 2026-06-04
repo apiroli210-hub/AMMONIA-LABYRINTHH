@@ -1,0 +1,30 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-maze-bg: #f8fafc;
+  --color-maze-wall: #7393b3;
+  --color-maze-nitrogen: #ffffed;
+  --color-maze-hydrogen: #0284c7;
+  --color-maze-text: #0f172a;
+  --color-maze-text-muted: #475569;
+  --color-maze-border: #cbd5e1;
+  --color-maze-surface: #eef2f6;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  min-height: 100%;
+  background-color: var(--color-maze-bg);
+  color: var(--color-maze-text);
+}
+
+body {
+  font-family: 'Segoe UI', system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
